@@ -1,0 +1,54 @@
+- generic [ref=e361]:
+  - generic [ref=e362]:
+    - generic [ref=e363]:
+      - generic [ref=e364]:
+        - generic [ref=e365]:
+          - button "Open Menu" [ref=e366] [cursor=pointer]
+          - img "Open Menu" [ref=e367]
+        - generic [ref=e368]: Swag Labs
+        - generic [ref=e370]: "2"
+      - generic [ref=e373]: "Checkout: Overview"
+    - generic [ref=e376]:
+      - generic [ref=e377]:
+        - generic [ref=e378]: QTY
+        - generic [ref=e379]: Description
+        - generic [ref=e380]:
+          - generic [ref=e381]: "1"
+          - generic [ref=e382]:
+            - link "Sauce Labs Backpack" [ref=e383] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e385]: carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.
+            - generic [ref=e386]: $29.99
+        - generic [ref=e388]:
+          - generic [ref=e389]: "1"
+          - generic [ref=e390]:
+            - link "Sauce Labs Bike Light" [ref=e391] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e393]: A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included.
+            - generic [ref=e394]: $9.99
+      - generic [ref=e396]:
+        - generic [ref=e397]: "Payment Information:"
+        - generic [ref=e398]: "SauceCard #31337"
+        - generic [ref=e399]: "Shipping Information:"
+        - generic [ref=e400]: Free Pony Express Delivery!
+        - generic [ref=e401]: Price Total
+        - generic [ref=e402]: "Item total: $39.98"
+        - generic [ref=e403]: "Tax: $3.20"
+        - generic [ref=e404]: "Total: $43.18"
+        - generic [ref=e405]:
+          - button [ref=e406] [cursor=pointer]:
+            - img "Go back" [ref=e407]
+            - text: Cancel
+          - button "Finish" [ref=e408] [cursor=pointer]
+  - contentinfo [ref=e409]:
+    - list [ref=e410]:
+      - listitem [ref=e411]:
+        - link "Twitter" [ref=e412] [cursor=pointer]:
+          - /url: https://twitter.com/saucelabs
+      - listitem [ref=e413]:
+        - link "Facebook" [ref=e414] [cursor=pointer]:
+          - /url: https://www.facebook.com/saucelabs
+      - listitem [ref=e415]:
+        - link "LinkedIn" [ref=e416] [cursor=pointer]:
+          - /url: https://www.linkedin.com/company/sauce-labs/
+    - generic [ref=e417]: © 2026 Sauce Labs. All Rights Reserved. Terms of Service | Privacy Policy
